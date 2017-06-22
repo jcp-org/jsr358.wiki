@@ -1,0 +1,49 @@
+== Presentations  ==
+
+{|- border="1"
+!Presentation
+!Prepared by
+!Date
+
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/Oracle-JSR-358-July-2013.pdf Oracle's proposals on licensing and open-source (updated)]
+| Oracle
+| July 2013
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-Progress-June-2013.pdf Progress report ]
+| Patrick Curran
+| June 2013
+|- 
+|  [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-05-1415/Oracle-JSR-358.pdf Oracle's proposals on licensing and open-source ]
+| Oracle
+| May 2013
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/RH_RI_TCK.pdf Response on TCK and RI licensing ]
+| RedHat
+| February 2013
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-February-2013.pdf Updated summary presentation ]
+| Patrick Curran
+| February 2013
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/RITCKLicensingProposal-v1.1.pdf TCK and RI licensing ]
+| CloudBees
+| January 2013
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/Patent-Altenatives-and-Standard-Licenses.pdf Patents and standard licensing ]
+| IBM
+| November 2012
+|- 
+|  [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2012-10-16/Hub-and-Spoke-Alternative.pdf Alternatives to hub-and-spoke IP flow ]
+| IBM
+| September 2012
+|- 
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JavaTOU-July21-2012.pdf Terms of Use for JSR collaboration projects ]
+| Patrick Curran
+| July 2012
+|- 
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR358-July31-2012.pdf Summary presentation ]
+| Patrick Curran
+| July 2012
+
+|}
