@@ -1,0 +1,243 @@
+==Meeting materials ==  
+
+{|- border="1"
+!Date
+!Agenda & Materials
+!Minutes
+|- 
+| May 28 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-May-28-2015.html Agenda ]
+| 
+|- 
+| May 7 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-May-7-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-May-7-2015.html Minutes ]
+|- 
+| April 9 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-April-9-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-April-9-2015.html Minutes ]
+|- 
+| April 2 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-April-2-2015.html Agenda ]
+| [https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-April-2-2015.html Minutes ]
+|- 
+| March 26 2015 Working Group
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-March-26-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-March-26-2015.html Minutes ]
+|- 
+| March 19 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-March-19-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-March-19-2015.html Minutes ]
+|- 
+| March 5 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-March-5-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-March-5-2015.html Minutes ] 
+|- 
+| February 26 2015 Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Feb-26-2015.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Feb-26-2015.html Minutes ]
+|- 
+| February&nbsp;19&nbsp;2015&nbsp;Working&nbsp;Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Feb-19-2015.html Agenda ]
+| [https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Feb-19-2015.html  Minutes ]
+|- 
+| September&nbsp;19&nbsp;2014&nbsp;IP&nbsp;Working&nbsp;Group
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Sept-19-2014.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Sept-19-2014.html Minutes ]
+|- 
+| September 12 2014 IP Working Group
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Sept-12-2014.html Agenda ]
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Minutes-Sept-12-2014.html Minutes ]
+|- 
+| August 8 2014 IP Working Group
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Aug-8-2014.html Agenda ]
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Aug-8-2014.html  Minutes ]
+|- 
+| July 25 2014 IP Working Group
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-July-25-2014.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-July-25-2014.html  Minutes ]
+|- 
+| July 18 2014 IP Working Group
+| Meeting to discuss the Employer Contribution Agreement
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-July-18-2014.html  Minutes ]
+|- 
+| July 11 2014 IP Working Group
+| Meeting with lawyers to discuss the [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-04-15/UPL.pdf UPL]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-July-11-2014.html  Minutes ]
+|- 
+| June 27 2014 IP Working Group
+| Meeting with lawyers to discuss the [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-04-15/UPL.pdf UPL]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-June-27-2014.html  Minutes ]
+|- 
+| June 20 2014 IP Working Group
+| Meeting with lawyers to discuss the [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-04-15/UPL.pdf UPL]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-June-20-2014.html  Minutes ]
+|- 
+| December 12 2013 IP Working Group
+| [  https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Dec-12-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Dec-12-2013.html  Minutes ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/ProcessDoc-12December2013.pdf Process Document markup ]
+|- 
+| December 5 2013 IP Working Group
+| [  https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Dec-5-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Dec-5-2013.html  Minutes ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/ProcessDoc-05December2013.pdf Process Document markup ]
+|- 
+| November 21 2013 IP Working Group
+| [  https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Nov-21-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Nov-21-2013.html  Minutes ]
+|- 
+| November 12 2013 Expert Group
+| [  http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-11-12/JCP-EC-Agenda-November-2013.html Agenda ]
+| [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-11-12/November-2013-Public-Minutes.html#JSR358 Minutes ]
+|- 
+| October 31 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Oct-31-2013.html Agenda ]
+|  [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Minutes-Oct-31-2013.html  Minutes ]
+|- 
+| October 24 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Oct-24-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v8.pdf IP flow v8 ]
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Oct-24-2013.html Minutes ]
+|- 
+| October 17 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Oct-17-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v7.pdf IP flow v7 ]
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Oct17-22-2013.html Minutes ]
+|- 
+| October 8 2013 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-Oct-08-2013.html Agenda ]
+|  [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-10-08/October-2013-Public-Minutes.html#JSR358 Minutes ]
+|- 
+| September 19-20 2013 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-Sept-1920-2013.html Agenda ]
+|  [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-09-1920/September-2013-Public-Minutes.html#JSR358   Minutes ]
+|- 
+| August 22 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Aug-22-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v5.pdf IP flow v5 ]
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Aug-22-2013.html   Minutes ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v6.pdf IP flow v6 ] 
+|-
+| August 15 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Aug-15-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v4.pdf IP flow v4 ]
+|  [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Aug-15-2013.html   Minutes ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v5.pdf IP flow v5 ]
+|-   
+| August 8 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Aug-8-2013.html    Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v3.pdf IP flow v3 ]
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Aug-8-2013.html   Minutes ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v4.pdf IP flow v4 ]
+|-   
+| July 18 2013 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-July-18-2013.html    Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v2.pdf IP flow v2 ]
+|  [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-July-18-2013.html Minutes ]                                   
+|-   
+| July 11 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-July-11-2013.html Agenda ]
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-July-11-2013.html Minutes ]
+|-   
+| July 9 2013 Expert Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-July-9-2013.html Agenda ]
+| [  http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-07-09/July-2013-Public-Minutes.html#jsr358 Minutes ]
+|-    
+| June 27 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-June-27-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v2.pdf IP flow v2.0 ]
+| Meeting cancelled (no quorum)
+|- 
+| June 13 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-June-13-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v1.pdf IP flow v1.0 ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-June%2013-2013.html Minutes ]
+|-   
+| June 11 2013 Expert Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-June-6-2013.html Agenda ]
+| [ http://jcp.org/aboutJava/communityprocess/ec-public/materials/2013-06-11/June-2013-public-minutes.html#jsr358 Minutes ]
+|-   
+| June 6 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-June-6-2013.html Agenda ]
+| [ https://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Minutes-June%206-2013.html Minutes ]
+|- 
+| May 30 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-May-30-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-May-30-2013.html Minutes ]
+|- 
+| February 22 2013 IP Working Group
+| [ http://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Feb-22-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Feb-22-2013.html Minutes ]
+|- 
+| February 12 2013 Expert Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-Feb-12-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Minutes-Feb-12-2013.html Minutes ]
+|- 
+| February 1 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Feb-1-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Feb-1-2013.html Minutes ]
+|- 
+| January 25 2013 IP Working Group
+| [ http://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Jan-25-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Jan-25-2013.html Minutes ]
+|- 
+| January 16 2013 Expert Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Agenda-Jan-16-2013.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-Minutes-Jan-16-2013.html Minutes ]
+|- 
+| January 11 2013 IP Working Group
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Jan-11-2013.html Agenda ]
+| [ http://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Minutes-Jan-11-2013.html Minutes ]
+|-
+| January 4 2013 IP Working Group
+| [ http://java.net/downloads/jsr358/Meeting%20Materials/JSR-358-IPWG-Agenda-Jan-04-2013.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR358-IPRGoals-Draft003-1.pdf IPR goals - draft 3]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Jan-04-2013.html Minutes ]
+|-    
+| December 21 2012 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Dec-21-2012.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Dec-21-2012.html Minutes ]
+|-
+| December 14 2012 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Dec-14-2012.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Dec-14-2012.html Minutes ]
+|-
+| December 6 2012 IP Working Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Agenda-Dec-06-2012.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-IPWG-Minutes-Dec-06-2012.html Minutes ]
+|-
+| November 20 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JCP-EC-agenda-November-20-2012.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/Patent-Altenatives-and-Standard-Licenses.pdf IBM proposal on patents and standard licensing ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-minutes-November-20-2012.html Minutes ]
+|-
+| October 16 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-agenda-October-16-2012.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-minutes-October-16-2012.html Minutes  ]
+|-
+| September 12 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-agenda-September-12-2012.html Agenda ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR-358-EG-minutes-September-12-2012.html Minutes  ]
+|-
+| August 27 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20agenda%20-%20August%2027%202012.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSPA-ScottStark.html Scott Stark's summary of the JSPA ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20minutes-August%2027%202012.html Minutes  ]
+|-
+| August 14 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20agenda%20-%20August%2014%202012.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR358-July31-2012.pdf Summary presentation ]
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20minutes-August%2014%202012.html Minutes  ]
+|-
+| July 31 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20agenda%20-%20July%2031%202012.html Agenda ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR358-July31-2012.pdf Summary presentation ]
+<br/> [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JavaTOU-July21-2012.pdf Terms of Use for JSR collaboration projects ]
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20minutes-July%2031%202012.html Minutes  ]
+|-
+| July 12 2012 Expert Group
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20agenda%20-%20July%2012%202012.html Agenda  ]
+| [  https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/JSR%20358%20EG%20minutes%20-%20July%2012%202012.html Minutes  ]
+
+|}
