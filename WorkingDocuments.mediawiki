@@ -1,0 +1,28 @@
+== Working Documents (the output from this JSR) ==  
+
+
+{|- border="1"
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/IP-flow-v14.pdf IP Flow document (version 14) ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/IP-flow-v13.pdf IP Flow document (version 13) ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/IP-flow-v12.pdf IP Flow document (version 12) ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/IP-flow-v11.pdf IP Flow document (version 11) ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/IP-flow-v10.pdf IP Flow document (version 10) ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/IP-flow-v8.pdf IP Flow document (version 8) ]
+|-
+| [https://jcp.org/aboutJava/communityprocess/ec-public/materials/2014-04-15/UPL.pdf Universal Permissive License (UPL) ]
+|-
+| [https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/UPL%20Revision%202014-09-14-1.pdf UPL (revised Sept 14 2014) ]
+|-
+| [ https://github.com/jcp-org/jsr358/issues The Issue Tracker ]
+|-
+| [https://github.com/jcp-org/jsr358/tree/master/files/Meeting%20Materials/ProcessDoc-12December2013.pdf Marked-up Process Document ]
+|-
+| [ https://github.com/jcp-org/jsr358/tree/master/files/Working%20Documents/JSR358-TaskList.html Task List ]
+|}
+
